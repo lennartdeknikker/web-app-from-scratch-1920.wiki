@@ -18,5 +18,5 @@ This application shows users past and future spaceX launches on a dashboard.
 - App (to initialize all modules and create a countdown timer)
 
 ## Diagram
-![actor diagram](https://github.com/lennartdeknikker/web-app-from-scratch-1920/blob/master/wiki-assets/diagrams/actor%20diagram.png)
+![actor diagram](https://github.com/lennartdeknikker/web-app-from-scratch-1920/blob/master/wiki-assets/diagrams/actor-diagram.png)
 
